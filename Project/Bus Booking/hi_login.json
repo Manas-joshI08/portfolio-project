@@ -1,0 +1,11 @@
+{
+    "loginTitle": "लॉगिन",
+    "usernameLabel": "👤 उपयोगकर्ता नाम",
+    "passwordLabel": "🔒 पासवर्ड",
+    "loginButton": "लॉगिन",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "registerPrompt": "नया खाता बनाएं",
+    "loginLink": "साइन इन करें",
+    "signUpLink": "साइन अप करें",
+    "registerLink": "रजिस्टर"
+}

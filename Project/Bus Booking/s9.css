@@ -1,0 +1,154 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+    color: #003366;
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Navigation Styles */
+nav {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+}
+
+nav .logo {
+    padding: 10px;
+    border-radius: 5px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+
+nav .logo img {
+    width: 40px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+nav .logo img:hover {
+    transform: scale(1.1);
+}
+
+nav .links {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+nav .links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    background: #005599;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 85, 153, 0.5);
+    border: 2px solid #003366;
+    transition: all 0.3s ease-in-out;
+    animation: pulse 1.5s infinite;
+}
+
+nav .links a:hover {
+    color: #FFD700;
+    text-decoration: underline;
+    transform: translateY(-5px);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* About Container Styles */
+.about-container {
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: white;
+    color: #003366;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    animation: box-slide-in 0.8s ease-out;
+    text-align: center;
+}
+
+@keyframes box-slide-in {
+    0% {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* About Content Styles */
+.about-content h1 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    text-align: left;
+    color: #005599;
+    margin-top: 20px;
+}
+
+.about-content p {
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.about-content ul {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.about-content ul li {
+    margin-bottom: 10px;
+}
+
+/* Back Button Styles */
+.btn-back {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0, 51, 102, 0.3); /* Added box shadow */
+}
+
+.btn-back:hover {
+    background-color: #005599;
+    box-shadow: 0 8px 20px rgba(0, 85, 153, 0.5);
+}
+
+.btn-back:active {
+    background-color: #002244;
+    box-shadow: 0 5px 15px rgba(0, 34, 68, 0.5);
+}

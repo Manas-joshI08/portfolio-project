@@ -1,0 +1,184 @@
+/* s4.css */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: white;
+    color: #003366;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+nav .logo {
+    padding: 10px;
+    border-radius: 5px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+
+nav .logo img {
+    width: 40px; /* Further reduced logo size */
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+nav .logo img:hover {
+    transform: scale(1.1);
+}
+
+nav .links {
+    display: flex;
+    align-items: center;
+    margin-left: auto; /* Align links to the right */
+}
+
+nav .links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+    background: #005599;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 85, 153, 0.5);
+}
+
+nav .links a:hover {
+    text-decoration: underline;
+    color: #FFD700; /* Gold color on hover */
+    transform: translateY(-5px);
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.login-container {
+    max-width: 400px; /* Adjusted container width */
+    margin: 100px auto; /* Centered the login container */
+    padding: 20px;
+    background-color: white;
+    color: #003366;
+    box-shadow: 0 0 10px rgba(0, 85, 153, 0.5), 0 0 20px rgba(0, 85, 153, 0.5); /* Added blue box shadow */
+    border-radius: 10px;
+    animation: slide-in 0.8s ease-out;
+    text-align: center; /* Center align the text */
+}
+
+@keyframes slide-in {
+    0% {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+h1 {
+    text-align: center;
+    color: #003366;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: left; /* Align labels to the left */
+}
+
+.form-group input, .form-group select {
+    width: calc(100% - 30px); /* Adjust width to fit the container */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    margin-bottom: 10px; /* Add some spacing between inputs */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: #003366;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 51, 102, 0.5);
+}
+
+.form-group .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #005599;
+    box-shadow: 0 0 10px rgba(0, 85, 153, 0.5);
+}
+
+/* Additional custom styles */
+.btn:active {
+    background-color: #002244;
+    box-shadow: 0 0 5px rgba(0, 34, 68, 0.5);
+}
+
+.container p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    margin: 0;
+}

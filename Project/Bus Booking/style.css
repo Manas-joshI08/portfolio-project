@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('bus.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(255, 255, 255);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+}
+
+.logo {
+    flex: 2;
+}
+
+.logo img {
+    width: 90px;
+    margin-right: 10px;
+    height: 60px;
+}
+
+nav {
+    flex: 3;
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav a {
+    margin-left: 40px;
+    text-decoration: none;
+    color: #043870; /* Adjust link color as needed */
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.registration-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.registration-form {
+    width: 300px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent background */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Attractive shadow */
+    text-align: center;
+}
+
+.registration-form h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.registration-form form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.registration-form form label {
+    margin-bottom: 5px;
+    font-size: 16px;
+    color: #555;
+}
+
+.registration-form form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.registration-form form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2675c9;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.registration-form form button:hover {
+    background-color: #0056b3;
+}
+
+.top-bar span {
+    color: rgb(209, 13, 13);
+}
+
+.top-bar ul {
+    list-style: none;
+    display: flex;
+}
+
+.top-bar li {
+    margin: 8px 20px 5px;
+}
+
+.top-bar a {
+    color: white;
+}
+
+.top-bar a:hover {
+    color: rgb(260, 255, 255); /* Correct color definition */
+}

@@ -1,0 +1,11 @@
+{
+    "loginTitle": "Login",
+    "usernameLabel": "👤 Username",
+    "passwordLabel": "🔒 Password",
+    "loginButton": "Login",
+    "forgotPassword": "Forgot Password?",
+    "registerPrompt": "Create a new account",
+    "loginLink": "Sign In",
+    "signUpLink": "Sign Up",
+    "registerLink": "Register"
+}

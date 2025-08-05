@@ -1,0 +1,6 @@
+{
+    "loginTitle": "लॉगिन",
+    "usernameLabel": "👤 उपयोगकर्ता नाम",
+    "passwordLabel": "🔒 पासवर्ड",
+    "loginButton": "लॉगिन"
+}

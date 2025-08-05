@@ -1,0 +1,8 @@
+{
+    "register_title": "Register",
+    "username_label": "Username",
+    "lastname_label": "Last Name",
+    "email_label": "Email",
+    "password_label": "Password",
+    "register_button": "Register"
+}

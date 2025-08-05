@@ -1,0 +1,326 @@
+/* General Animation Styles */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* General Styling */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #e4f1f7, #f6f6f6);
+    color: #003366;
+    animation: fadeIn 0.8s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header Section Styling */
+header {
+    background: #005f8c;
+    color: white;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header .logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+header .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+header .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header .nav-links a:hover {
+    color: #ffcc00;
+}
+
+/* Hero Section */
+.hero {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 30px auto;
+    max-width: 1200px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #005f8c;
+}
+
+.hero p {
+    font-size: 1.3em;
+    color: #555;
+}
+
+.hero .cta-button {
+    background: #ff6b6b;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.hero .cta-button:hover {
+    background: #ff4c4c;
+    transform: scale(1.05);
+}
+
+/* Features Section */
+.features {
+    margin: 50px auto;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #005f8c;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-item {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.feature-item img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Routes Section */
+.most-loved-routes {
+    margin: 50px auto;
+}
+/* Most Loved Routes Section */
+.most-loved-routes {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.most-loved-routes h2 {
+    font-size: 2.5em;
+    color: #005f8c;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease;
+}
+
+/* Grid Layout for Route Boxes */
+.routes-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Route Card Styling */
+.route-card {
+    background: #ffffff;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    transition: all 0.3s ease;
+    animation: fadeIn 1s ease;
+}
+
+.route-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    animation: cardHover 0.6s ease-in-out;
+}
+
+/* Route Card Image */
+.route-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Route Card Content */
+.route-card h3 {
+    font-size: 1.5em;
+    color: #005f8c;
+    margin-bottom: 10px;
+}
+
+.route-card p {
+    font-size: 1em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.route-card .route-rating {
+    font-size: 1em;
+    color: #ffaa00; /* Gold for ratings */
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Call-to-Action Button in Route Cards */
+.route-card .cta-button {
+    background: #ff6b6b;
+    padding: 10px 25px;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.route-card .cta-button:hover {
+    background: #ff4c4c;
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer Section */
+footer {
+    background: linear-gradient(135deg, #002a40, #003d66);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    text-align: center;
+}
+
+.footer-section h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #ffcc00;
+}
+
+.footer-section p,
+.footer-section ul {
+    font-size: 1em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: white;
+}
+
+.footer-section ul li {
+    margin: 5px 0;
+}
+
+.footer-section a {
+    color: #ffcc00;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #ff8c00;
+}
+
+/* Footer Bottom Section */
+.footer-bottom {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #ccc;
+    border-top: 1px solid #004d66;
+    padding-top: 15px;
+}
+
+/* Social Media Icons in Footer */
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-media a {
+    background: #005f8c;
+    color: white;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.social-media a:hover {
+    background: #ff8c00;
+    transform: scale(1.2);
+}

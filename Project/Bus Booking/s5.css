@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: flex-start; /* Align the logo to the left */
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f8f9fa; /* Lighter background for a clean look */
+    border-bottom: 2px solid #ddd; /* Add subtle border */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow for depth */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+/* Navigation Styles */
+nav {
+    display: flex;
+    justify-content: space-between; /* Space between the logo and the links */
+    align-items: center; /* Center align the nav links vertically */
+    background-color: #043870; /* Background color for nav bar */
+    padding: 0 20px; /* Add padding to the nav bar */
+}
+
+.links {
+    display: flex;
+    gap: 20px; /* Add space between nav items */
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff; /* White text color */
+    font-weight: bold; /* Make links bold */
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+    font-size: 1.1rem; /* Slightly larger font for better readability */
+}
+
+nav a i {
+    margin-right: 8px; /* Add space between icon and text */
+}
+
+nav a:hover {
+    color: #ffcc00; /* Change link color on hover */
+    text-decoration: underline; /* Underline on hover */
+}
+
+/* Container Styles */
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #043870; /* Match header color */
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #043870; /* Match header color */
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: all 0.3s ease; /* Smooth transition for focus effect */
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4bc3eb; /* Add focus border color */
+    outline: none; /* Remove default outline */
+    box-shadow: 0 0 5px rgba(75, 195, 235, 0.5); /* Add subtle focus shadow */
+}
+
+/* Enhanced Button Styles */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #4bc3eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease, transform 0.3s ease; /* Smooth transition for hover effect */
+    width: 100%;
+    animation: pulse 1.5s infinite; /* Adding pulse animation */
+}
+
+.btn:hover {
+    background-color: #19f227;
+    transform: scale(1.05); /* Add slight zoom on hover */
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Extra Styling for User Info */
+.user-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 70px); /* Adjust height to center content */
+    text-align: center;
+    color: #fff; /* White text color */
+    background: linear-gradient(135deg, #1e90ff 0%, #043870 100%); /* Gradient background */
+    padding: 20px;
+}
+
+.user-info h2 {
+    font-size: 2.5rem; /* Increase font size */
+    background: rgba(0, 0, 0, 0.5); /* Add background with opacity */
+    padding: 20px;
+    border-radius: 10px;
+    transition: background 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.user-info h2:hover {
+    background: rgba(0, 0, 0, 0.7); /* Darker background on hover */
+}
+
+/* Add Animation for Form Inputs */
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    animation: slideIn 0.5s ease-out;
+}
+
+/* Add responsive design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .user-info h2 {
+        font-size: 2rem;
+        padding: 15px;
+    }
+}

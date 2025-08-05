@@ -1,0 +1,8 @@
+{
+    "homeLink": "मुखपृष्ठ",
+    "aboutLink": "हमारे बारे में",
+    "bookLink": "अभी बुक करें",
+    "contactLink": "संपर्क करें",
+    "logoutLink": "लॉग आउट",
+    "welcomeMessage": "स्वागत है, <?php echo $username; ?>!"
+}

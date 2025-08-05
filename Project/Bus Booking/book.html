@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Booking System</title>
+    <style>
+        /* Add some basic styling */
+        .autocomplete-suggestions {
+            border: 1px solid #ddd;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        .autocomplete-suggestion {
+            padding: 8px;
+            cursor: pointer;
+        }
+        .autocomplete-suggestion:hover {
+            background-color: #f0f0f0;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="search-section" class="hidden">
+        <div>
+            <label for="statess">Select statess:</label>
+            <input type="text" id="states" placeholder="Enter states">
+            <div id="statess-suggestions" class="autocomplete-suggestions"></div>
+        </div>
+
+        <div>
+            <label for="city">Select City:</label>
+            <input type="text" id="city" placeholder="Enter city" disabled>
+            <div id="city-suggestions" class="autocomplete-suggestions hidden"></div>
+        </div>
+
+        <div>
+            <label for="pickup-point">Select Pick-up Point:</label>
+            <input type="text" id="pickup-point" placeholder="Enter pick-up point" disabled>
+            <div id="pickup-suggestions" class="autocomplete-suggestions hidden"></div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('book-now').addEventListener('click', function() {
+            document.getElementById('search-section').classList.remove('hidden');
+        });
+
+        document.getElementById('states').addEventListener('input', function() {
+            const query = this.value;
+            if (query.length > 2) {
+                fetch(`search.php?type=states&query=${query}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        const suggestions = document.getElementById('states-suggestions');
+                        suggestions.innerHTML = '';
+                        data.forEach(states => {
+                            const suggestion = document.createElement('div');
+                            suggestion.classList.add('autocomplete-suggestion');
+                            suggestion.innerText = states;
+                            suggestion.addEventListener('click', function() {
+                                document.getElementById('states').value = states;
+                                document.getElementById('city').disabled = false;
+                                document.getElementById('states-suggestions').innerHTML = '';
+                                fetchCities(states);
+                            });
+                            suggestions.appendChild(suggestion);
+                        });
+                    });
+            } else {
+                document.getElementById('states-suggestions').innerHTML = '';
+            }
+        });
+
+        function fetchCities(states) {
+            document.getElementById('city-suggestions').classList.remove('hidden');
+            document.getElementById('city').addEventListener('input', function() {
+                const query = this.value;
+                if (query.length > 2) {
+                    fetch(`search.php?type=city&query=${query}&statess=${statess}`)
+                        .then(response => response.json())
+                        .then(data => {
+                            const suggestions = document.getElementById('city-suggestions');
+                            suggestions.innerHTML = '';
+                            data.forEach(city => {
+                                const suggestion = document.createElement('div');
+                                suggestion.classList.add('autocomplete-suggestion');
+                                suggestion.innerText = city;
+                                suggestion.addEventListener('click', function() {
+                                    document.getElementById('city').value = city;
+                                    document.getElementById('pickup-point').disabled = false;
+                                    document.getElementById('city-suggestions').innerHTML = '';
+                                    fetchPickupPoints(states, city);
+                                });
+                                suggestions.appendChild(suggestion);
+                            });
+                        });
+                } else {
+                    document.getElementById('city-suggestions').innerHTML = '';
+                }
+            });
+        }
+
+        function fetchPickupPoints(states, city) {
+            document.getElementById('pickup-suggestions').classList.remove('hidden');
+            document.getElementById('pickup-point').addEventListener('input', function() {
+                const query = this.value;
+                if (query.length > 2) {
+                    fetch(`search.php?type=pickup&query=${query}&states=${states}&city=${city}`)
+                        .then(response => response.json())
+                        .then(data => {
+                            const suggestions = document.getElementById('pickup-suggestions');
+                            suggestions.innerHTML = '';
+                            data.forEach(pickup => {
+                                const suggestion = document.createElement('div');
+                                suggestion.classList.add('autocomplete-suggestion');
+                                suggestion.innerText = pickup;
+                                suggestion.addEventListener('click', function() {
+                                    document.getElementById('pickup-point').value = pickup;
+                                    document.getElementById('pickup-suggestions').innerHTML = '';
+                                });
+                                suggestions.appendChild(suggestion);
+                            });
+                        });
+                } else {
+                    document.getElementById('pickup-suggestions').innerHTML = '';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

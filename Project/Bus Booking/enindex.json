@@ -1,0 +1,8 @@
+{
+    "homeLink": "Home",
+    "aboutLink": "About",
+    "bookLink": "Book Now",
+    "contactLink": "Contact",
+    "logoutLink": "Log Out",
+    "welcomeMessage": "Welcome, <?php echo $username; ?>!"
+}

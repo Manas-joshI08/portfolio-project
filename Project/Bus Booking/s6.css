@@ -1,0 +1,164 @@
+/* s6.css */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: white;
+    color: #003366;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    background-color: #003366;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+nav .logo img {
+    width: 100px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+nav .logo img:hover {
+    transform: scale(1.1);
+}
+
+nav .links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+nav .links a:hover {
+    text-decoration: underline;
+    color: #FFD700; /* Gold color on hover */
+    transform: translateY(-5px);
+}
+
+nav .links a i {
+    margin-right: 5px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    color: #003366;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #003366;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: #003366;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 51, 102, 0.5);
+}
+
+.form-group .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.form-group input[type="text"] {
+    padding-left: 35px;
+}
+
+.form-group input[type="date"] {
+    padding-left: 10px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: white;
+    border-radius: 4px;
+    color: #003366;
+    cursor: pointer;
+}
+
+.form-group input[type="date"]:focus::-webkit-calendar-picker-indicator {
+    color: #003366;
+    cursor: pointer;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #005599;
+    box-shadow: 0 0 10px rgba(0, 85, 153, 0.5);
+}
+
+/* Additional custom styles */
+.btn:active {
+    background-color: #002244;
+    box-shadow: 0 0 5px rgba(0, 34, 68, 0.5);
+}
+
+.container p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    margin: 0;
+}
